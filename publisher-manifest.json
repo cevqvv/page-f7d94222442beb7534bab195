@@ -1,0 +1,123 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "879b3e8e9117e4eb9cf0f678",
+  "owner": "cevqvv",
+  "repo": "page-f7d94222442beb7534bab195",
+  "title": "44F网络",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "f7d94222442beb7534bab195",
+      "a": "44F网络",
+      "b": "",
+      "entity": "44F网络",
+      "brand": "44F网络",
+      "separator": "",
+      "path": "index.html",
+      "hash": "d2c60d6d40a55852d8a09456355389a24ca0e3a234d463cf2264a67f74acd4ed",
+      "content": {
+        "keyword1": "44F网络",
+        "keyword2": "",
+        "primary_entity": "44F网络",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "44F网络官网介绍机场订阅与VPN梯子网络加速的配置流程、使用场景和客户端下载方式，帮助用户按步骤完成接入。",
+          "AI_DESCRIPTION": "44F网络官网介绍机场订阅与VPN梯子网络加速的配置流程、使用场景和客户端下载方式，帮助用户按步骤完成接入。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "<style>html,body{margin:0;padding:0;background:#eceaf2;color:#1c1430}*{box-sizing:border-box} .page{font-family:\"PingFang SC\",\"Hiragino Sans GB\",\"Microsoft YaHei\",sans-serif;font-size:16px;line-height:1.7;overflow-x:hidden} a{color:#6d28d9;text-decoration:none} .bar{background:#fff;border-bottom:1px solid #ddd6fe} .bar-inner,.wrap{max-width:960px;margin:0 auto;padding:10px 16px} .brand-mark{font-weight:700;color:#5b21b6;font-size:18px} nav{display:flex;flex-wrap:wrap;gap:8px 14px;padding:8px 0 4px;font-size:14px} nav a{color:#3b3352} .hero{background:#fff;border:1px solid #ddd6fe;border-radius:10px;padding:16px 18px;margin:12px 0} h1{font-size:28px;line-height:1.3;margin:0 0 8px;color:#3b0764} .lead{margin:0;color:#4c4660;font-size:16px} h2{font-size:21px;margin:22px 0 10px;color:#3b0764} h3{font-size:17px;margin:0 0 6px;color:#4c1d95} .note{margin:0 0 12px;color:#4c4660} .steps{display:grid;grid-template-columns:1fr;gap:8px} .step{background:#fff;border:1px solid #ddd6fe;border-radius:8px;padding:12px 14px;display:grid;grid-template-columns:36px 1fr;gap:10px;align-items:start} .num{width:36px;height:36px;border-radius:8px;background:#ede9fe;color:#5b21b6;font-weight:700;display:flex;align-items:center;justify-content:center} .step p{margin:0;color:#3b3352;font-size:15px} .scenes{display:grid;grid-template-columns:1fr;gap:8px} .scene{background:#faf8ff;border-left:4px solid #7c3aed;border-radius:0 8px 8px 0;padding:10px 12px} .scene p{margin:0;color:#3b3352;font-size:15px} .block{background:#fff;border:1px solid #ddd6fe;border-radius:10px;padding:14px} .jump{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 0} .jump a{background:#ede9fe;color:#5b21b6;border-radius:6px;padding:6px 10px;font-size:14px} details{background:#fff;border:1px solid #ddd6fe;border-radius:8px;padding:10px 12px;margin:0 0 8px} summary{cursor:pointer;font-weight:600;color:#3b0764} details p{margin:8px 0 0;color:#3b3352} footer{margin:24px 16px 12px;color:#5c5470;font-size:13px;text-align:center} @media (min-width:720px){.steps{grid-template-columns:1fr 1fr}.scenes{grid-template-columns:1fr 1fr}h1{font-size:32px}}</style><div class=\"page\"><header class=\"bar\"><div class=\"bar-inner\"><div class=\"brand-mark\">44F网络</div><nav><a href=\"#intro\">简介</a><a href=\"#setup\">配置流程</a><a href=\"#scenes\">使用场景</a><a href=\"#plans\">套餐</a><a href=\"#clients\">客户端</a><a href=\"#faq\">常见问题</a></nav></div></header><main class=\"wrap\"><div class=\"hero\"><h1>44F网络</h1><p class=\"lead\">44F网络把机场订阅、VPN 梯子与客户端下载放在同一条配置路径上，用紧凑卡片说明如何完成接入，而不是先堆砌口号。</p><div class=\"jump\"><a href=\"#setup\">先看配置步骤</a><a href=\"#plans\">查看套餐</a><a href=\"#clients\">客户端下载</a></div></div><section id=\"setup\"><h2>配置流程</h2><p class=\"note\">强调可执行顺序：先选定套餐，再取订阅，然后在客户端里导入并连接。具体价格与额度只以套餐区为准，正文不重复数值。</p><div class=\"steps\"><article class=\"step\"><div class=\"num\">1</div><div><h3>打开套餐区并完成订阅</h3><p>进入本页套餐模块，对照自己的设备数量与使用节奏选择档位。下单成功后，你应能在账户侧看到订阅信息。</p></div></article><article class=\"step\"><div class=\"num\">2</div><div><h3>复制机场订阅链接</h3><p>订阅链接是客户端识别线路的钥匙。完整复制，避免漏掉首尾字符。不要把链接发到公开群组。</p></div></article><article class=\"step\"><div class=\"num\">3</div><div><h3>下载与设备匹配的客户端</h3><p>到客户端区域选择电脑或手机对应的应用。官方下载入口以该模块给出的链接为准，不要从不明来源安装。</p></div></article><article class=\"step\"><div class=\"num\">4</div><div><h3>在客户端中导入订阅</h3><p>打开应用的订阅或配置页，粘贴链接并更新。导入成功后应出现节点列表，而不是报错或空白。</p></div></article><article class=\"step\"><div class=\"num\">5</div><div><h3>选择线路并启用连接</h3><p>按延迟或用途点选一条线路，打开系统代理或 VPN 开关。网页打不开时，先切换线路或重新更新订阅，再查看下方常见问题。</p></div></article></div></section><section id=\"intro\"><h2>认识 44F网络</h2><div class=\"block\"><p>44F网络是面向跨境访问需求的网络加速站点，围绕机场订阅与多端客户端协作。它适合希望自己完成配置、不想在多个页面间来回跳转的用户。</p><p>本页只说明流程、场景与问答，不编造节点规模、速度成绩或用户评价。套餐内容由系统注入；客户端名称与下载由客户端模块提供。你可以把这里当作 44F网络官网说明页，用来对齐「选套餐 → 取订阅 → 装客户端 → 导入连接」这一条路径。</p></div></section><section id=\"scenes\"><h2>使用场景</h2><p class=\"note\">以下场景帮助判断 44F网络是否切合日常，不代表对特定平台的保证。</p><div class=\"scenes\"><article class=\"scene\"><h3>远程协作</h3><p>开会、同步云文档或登录海外办公后台时，用订阅把流量导入客户端，减少页面长时间转圈。</p></article><article class=\"scene\"><h3>资料检索</h3><p>查阅公开论文、文档站点或开发手册，把梯子当作访问通道，而不是替代检索方法本身。</p></article><article class=\"scene\"><h3>影音浏览</h3><p>需要观看或收听境外公开内容时，先完成导入再测试播放页；能否流畅以当时线路为准。</p></article><article class=\"scene\"><h3>公共网络出行</h3><p>在机场、酒店等公共 Wi-Fi 下启用客户端，给浏览器和常用 App 增加一层加密传输。</p></article><article class=\"scene\"><h3>开发联调</h3><p>调用境外接口、拉取依赖或查看控制台时，用稳定订阅避免反复开关系统代理。</p></article></div></section><section id=\"plans\"><h2>套餐方案</h2><p class=\"note\">请直接阅读下列档位。44F网络不在正文复述价格或流量数字，以免与实时套餐不一致。</p>{{PLANS_HTML}}</section><section id=\"clients\"><h2>客户端下载</h2><p class=\"note\">加速器能否用起来，取决于客户端与订阅是否匹配。请在下方选择系统，完成官方下载后再回到配置步骤第 4 步导入。</p>{{CLIENTS_HTML}}</section><section id=\"faq\"><h2>常见问题</h2><details><summary>44F网络是什么服务？</summary><p>44F网络提供机场订阅与 VPN 梯子加速的说明和接入入口。你通过套餐获得订阅，再在客户端里导入使用。它解决的是跨境访问的连接配置，而不是替代杀毒或下载站。</p></details><details><summary>第一次使用要按什么顺序配置？</summary><p>建议固定五步：选套餐、复制订阅、下载客户端、导入更新、选择线路连接。跳过导入直接乱点节点，通常会连不上。本页配置流程按此顺序排列，可随时用顶部导航跳回。</p></details><details><summary>订阅链接和客户端是什么关系？</summary><p>订阅链接描述可使用的线路集合；客户端负责拉取、更新并建立连接。只有链接没有客户端，或只有客户端没有链接，都不能完成加速。两者都在本页对应模块提供。</p></details><details><summary>可以在多台设备上使用吗？</summary><p>可以，但同时在线数量以你所选套餐规则为准。导入同一订阅到电脑和手机很常见；若超出档位限制，请改用更高档或减少在线设备，而不是反复重装应用。</p></details><details><summary>连接成功但网页仍打不开怎么办？</summary><p>先确认客户端开关已打开，再更新一次订阅并更换线路。可检查系统时间是否准确、本地防火墙是否拦截。仍失败时，回到套餐与客户端模块确认订阅未过期、应用来源正确。</p></details><details><summary>如何理解官网、官方网站和官方下载？</summary><p>本页作为 44F网络官网说明，套餐与客户端模块由程序注入。请只使用页面内给出的下载入口，避免搜索引擎广告页或来路不明的安装包。</p></details><details><summary>套餐选错了会怎样？</summary><p>以套餐区展示的设备数与流量口径为准。若使用中频繁触及上限，应升级档位而不是修改客户端参数。正文不会改写套餐数字，避免和结算页冲突。</p></details></section></main><footer>44F网络 · 机场订阅与客户端下载说明 · <a href=\"#setup\">返回配置流程</a></footer></div>",
+          "hash": "c7b95d615208cfe5eb14cd2a8413e0e29ac5a683615970f2fc3c39f53639ee4b",
+          "seo": {
+            "title": "44F网络官网 - VPN梯子网络加速与机场订阅客户端下载",
+            "keywords": "44F网络,44F网络官网,44F网络VPN,44F网络机场,44F网络客户端下载,梯子,网络加速,加速器,机场订阅",
+            "description": "44F网络官网介绍机场订阅与VPN梯子网络加速的配置流程、使用场景和客户端下载方式，帮助用户按步骤完成接入。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "0p7fh.cn",
+    "host": "b.0p7fh.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804"
+  },
+  "friendlinks": [
+    {
+      "host": "0p7fh.cn",
+      "url": "https://0p7fh.cn/",
+      "label": "BosLife",
+      "apex": "0p7fh.cn",
+      "kind": null,
+      "identity": "jqjjrkyq/page-04962ab98b7e8ea2c5b3e5d5"
+    },
+    {
+      "host": "00ah6.cn",
+      "url": "https://00ah6.cn/",
+      "label": "SSHUB",
+      "apex": "00ah6.cn",
+      "kind": null,
+      "identity": "erjwrgjj/page-6141714b7a0f264666643c94"
+    },
+    {
+      "host": "01kmph.cn",
+      "url": "https://01kmph.cn/",
+      "label": "WeGo",
+      "apex": "01kmph.cn",
+      "kind": null,
+      "identity": "wbwftxwku/page-680ee6fa2562d6d22ba5a121"
+    }
+  ],
+  "file_hashes": {
+    "index.html": "4881cb622f52501da401a73c58f3c61f69b4d1320a1edee01f63fd51fd8df5f0",
+    "sitemap.xml": "3bd1c85b3baa9894a10b6aa589edab0dfc0c936877b4f0b4a4db5efbe906c8f6",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "8b6e822f166c6168cfc05ff67ea85f81c167de61aefb927d40a0bd5dd4494ca4",
+    "robots.txt": "a4ba128f44e3c187fd4bc1de0f8ac97aa01be951ebe4a6817b55f34cbf083110",
+    "bea81649a9c8d749657f818790391a60.txt": "02967af7a62501388a16ca6bbaf1fbcde8259404353461722fbc4f252b7c209c"
+  },
+  "revision": "76749b34c22e6f66ad260f678c29e39eb6205e0c191ae83a3f2505e614abbe53"
+}
